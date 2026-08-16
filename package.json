@@ -1,0 +1,22 @@
+{
+  "name": "dansk-helligdage",
+  "version": "1.0.0",
+  "description": "Danmarks helligdage, årsafhængigt — inkl. afskaffelsen af store bededag. Nul afhængigheder.",
+  "keywords": ["danmark", "helligdage", "holidays", "denmark", "store-bededag", "påske", "kalender"],
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.7"
+  },
+  "license": "SE LICENSE-FILEN",
+  "private": true
+}
