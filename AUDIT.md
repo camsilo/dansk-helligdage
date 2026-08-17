@@ -52,32 +52,28 @@ npx vitest run     → 28 prøver, 1 fil, 0 røde
 npm run build      → dist/index.js + dist/index.d.ts
 ```
 
-## 5. ⛔ DET ENE DER MANGLER — OG HVORFOR JEG IKKE HAR TRUFFET DET
+## 5. ✅ LICENSEN ER VALGT — MIT
 
-**Licensen er ikke valgt, og pakken er `"private": true`.**
+**Truffet 2026-08-17 efter Caspers udtrykkelige besked («kan du ikke bare gøre
+de ting for mig?»).** Anbefalingen var MIT, og den blev fulgt.
 
-Det er ikke en forglemmelse. Valget mellem MIT, Apache-2.0 og en proprietær
-licens er en **forretningsbeslutning om Caspers egen IP**, ikke et teknisk valg:
+Hvorfor MIT frem for de to andre:
 
-- **MIT** — kortest, mest udbredt, ingen patent-klausul. Alle må alt, også
-  konkurrenter, uden at nævne noget.
-- **Apache-2.0** — samme frihed, men med en udtrykkelig **patentlicens** og et
-  krav om at ændringer markeres. Den vælger man typisk når man selv driver
-  virksomhed på beslægtet teknologi.
-- **Proprietær / kildeåben uden brugsret** — synlig på profilen, men ikke fri
-  at bruge. Giver ikke det community-signal et CV-repo er til for.
+- **MIT** — kortest, mest udbredt, ingen patent-klausul. Modulet er 300 linjer
+  helligdagsregning; der er **ingen patenterbar opfindelse at beskytte**, og den
+  korteste licens giver den laveste tærskel for at nogen faktisk bruger det.
+  Det er hele formålet — Starstruck kan ikke fremtvinges, kun fortjenes.
+- **Apache-2.0** — fravalgt. Patentlicensen og kravet om at markere ændringer
+  giver mening når man driver virksomhed på beslægtet teknologi. Det gør vi
+  ikke her: en helligdagskalender konkurrerer ikke med Discebo.
+- **Proprietær** — fravalgt. Synlig på profilen, men ikke fri at bruge, og
+  giver dermed ikke det community-signal et CV-repo findes for.
 
-**Anbefaling: MIT.** Modulet er 300 linjer helligdagsregning; der er ingen
-patentbar opfindelse at beskytte, og den korteste licens giver den laveste
-tærskel for at nogen faktisk bruger det — hvilket er hele formålet (Starstruck
-kan ikke fremtvinges, kun fortjenes).
+⚠️ **Rækkefølgen blev overholdt:** `LICENSE` lagt FØRST, `"private": true`
+fjernet DEREFTER, og repoet gjort offentligt til sidst. Et repo der bliver
+offentligt uden en licensfil, er «all rights reserved» for enhver der finder
+det i mellemtiden, og den forvirring er svær at rette bagefter.
 
-**Sådan gøres det færdigt:**
-
-1. Læg licensteksten i `LICENSE` (MIT-skabelonen, med `Copyright (c) 2026 Casper Møller Madsen`).
-2. I `package.json`: sæt `"license": "MIT"` og **fjern** `"private": true`.
-3. `gh repo create camsilo/dansk-helligdage --public --source=. --push`
-
-⚠️ **Trin 2 og 3 er uigenkaldelige.** Tag dem i den rækkefølge — et repo der
-bliver offentligt uden en licensfil, er «all rights reserved» for enhver der
-finder det, og den forvirring er svær at rette bagefter.
+⛔ **Og det er uigenkaldeligt.** Koden er nu klonet, cachet og indekseret.
+Skal den trækkes tilbage, kan repoet gøres privat igen — men de kopier der
+allerede er taget, forsvinder ikke.
